@@ -1,0 +1,7 @@
+wait 20
+click 750 380
+wait 6
+click 558 290
+wait 1
+click 646 572
+wait 14

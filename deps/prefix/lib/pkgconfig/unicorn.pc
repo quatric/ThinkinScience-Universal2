@@ -1,0 +1,8 @@
+Name: unicorn
+Description: Unicorn emulator engine
+Version: 2.1.4
+libdir=/Volumes/SSD/larsen/claude-tmp/claude-502/-Volumes-SSD-larsen-Claude-data-scratch-workspaces-d3f93150-7c9f-44f2-b20b-f8d85acdb956-bd4a5356-de64-42b4-a297-824b0a998c4b-scratch-2026-10-22-0ed0b1/1a46c1d9-88ae-4c5a-9eba-1b1da2bfade1/scratchpad/ts/deps/prefix/lib
+includedir=/Volumes/SSD/larsen/claude-tmp/claude-502/-Volumes-SSD-larsen-Claude-data-scratch-workspaces-d3f93150-7c9f-44f2-b20b-f8d85acdb956-bd4a5356-de64-42b4-a297-824b0a998c4b-scratch-2026-10-22-0ed0b1/1a46c1d9-88ae-4c5a-9eba-1b1da2bfade1/scratchpad/ts/deps/prefix/include
+Libs: -L${libdir} -lunicorn
+Libs.private: -lpthread -lm
+Cflags: -I${includedir}
