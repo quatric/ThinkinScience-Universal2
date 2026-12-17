@@ -7,7 +7,7 @@
 
 namespace host {
 
-extern std::string gameApp;   // path of the original "Thinkin' Science.app"
+extern std::string gameApp;    // path of the original "Thinkin' Science.app"
 extern std::string supportDir; // where preferences and player files go
 
 // The emulated screen. Pixels are 32-bit ARGB, stored big-endian (A,R,G,B
@@ -18,14 +18,14 @@ extern int screenW, screenH;
 enum : uint32_t { kCmd = 0x100, kShift = 0x200, kCapsLock = 0x400, kOption = 0x800, kControl = 0x1000 };
 
 struct Input {
-	enum Kind { MouseDown, MouseUp, MouseMove, KeyDown, KeyRepeat, KeyUp, Wheel, Quit } kind;
-	int x = 0, y = 0;     // screen coordinates
-	uint16_t macKey = 0;  // virtual key code
-	uint8_t ch = 0;       // Mac Roman character
-	uint32_t mods = 0;
-	int clicks = 1;
-	int wheel = 0;
-	double time = 0;      // seconds since startup
+    enum Kind { MouseDown, MouseUp, MouseMove, KeyDown, KeyRepeat, KeyUp, Wheel, Quit } kind;
+    int x = 0, y = 0;    // screen coordinates
+    uint16_t macKey = 0; // virtual key code
+    uint8_t ch = 0;      // Mac Roman character
+    uint32_t mods = 0;
+    int clicks = 1;
+    int wheel = 0;
+    double time = 0; // seconds since startup
 };
 
 extern int mouseX, mouseY;
